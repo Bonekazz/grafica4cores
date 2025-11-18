@@ -15,6 +15,7 @@ async function getProductBySlug() {
     error: null
   }
 }
+
 export default async function ProductPage() {
 
   const { product } = await getProductBySlug();
@@ -31,10 +32,10 @@ export default async function ProductPage() {
         {/** PRODUCT NAME **/}
         <h1 className="text-[1.8rem]">{ product.name }</h1>
 
-        {/** PROPERTY INPUTS **/}
-        <section></section>
-
-
+        <div>
+          <p>mínimo de {product.min_quant}{product.measurement} por</p>
+          <p className="text-[2rem] font-bold">R$ {product.price}</p>
+        </div>
 
         {/** PRODUCT DESCRIPTION **/}
         <section>
@@ -46,10 +47,10 @@ export default async function ProductPage() {
           <button className="w-full py-4 px-5 bg-black text-white rounded-full text-[1.8rem]">Pedir no Whatsapp</button>
         </div>
 
-        {/** RELATED PRODUCTS **/}
-        <section></section>
-
       </main>
+
+      {/** RELATED PRODUCTS **/}
+      <section></section>
 
     </div>
   );
