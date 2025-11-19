@@ -2,9 +2,9 @@ async function getTopProducts() {
   return {
     topProducts: [
       { name:"Camisa Simples Manga Curta", slug: "camisa-simples-manga-curta", price: 10, min_price: 50, min_quant: 5, measurement: "und", step: 1, thumb:"" },
-      { name:"Cartão de Visita 4x4", slug: "", price: 10, min_price: 50, min_quant: 5, measurement: "und", step: 100, thumb:"" },
-      { name:"Lona para Divulgação", slug: "", price: 20, min_price: 100, min_quant: 5, measurement: "m²", step: null, thumb:"" },
-      { name:"Uniforme Esportivo", slug: "", price: 30, min_price: 150, min_quant: 5, measurement: "und", step: 1, thumb:"" },
+      { name:"Cartão de Visita 4x4", slug: "cartao-de-visita-4x4", price: 10, min_price: 50, min_quant: 5, measurement: "und", step: 100, thumb:"" },
+      { name:"Lona para Divulgação", slug: "lona-para-divulgacao", price: 20, min_price: 100, min_quant: 5, measurement: "m²", step: null, thumb:"" },
+      { name:"Uniforme Esportivo", slug: "uniformne-esportivo", price: 30, min_price: 150, min_quant: 5, measurement: "und", step: 1, thumb:"" },
     ], 
     error: null
   }
